@@ -12,6 +12,7 @@ Emerging Technologies
 
 # Description
 IoT devices can create a lot of data in short period of time.  The IBM Watson IoT Platform offers great extensions to storing the data directly into a database on your IBM Cloud.  Once you have configured storage of your IoT data into a database, you can create an application to analyze and view your data through plots.  
+
 In this code pattern, we setup a Cloudant database to receive IoT data and then create an application to view and analyze the data.  The application uses a python backend which reads and performs analysis on the data and sends to a javascript frontend where the application uses plotly js to create interactive plots for the data.  These plots include viewing raw data across days, viewing hourly stats and trends, comparing devices data and viewing any correlation plots.
 
 
