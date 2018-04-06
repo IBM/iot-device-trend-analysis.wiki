@@ -25,7 +25,11 @@ In this code pattern, we setup a Cloudant database to receive IoT data and then 
 
 
 # Try the app
-http://slam-iot-analytics.mybluemix.net/
+* http://slam-iot-analytics.mybluemix.net/
+
+
+# Video
+* https://youtu.be/AVD99LVwnKE
 
 
 # Overview
